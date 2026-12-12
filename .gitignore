@@ -1,0 +1,6 @@
+# Nur die fertige GitHub-Pages-Seite kommt ins öffentliche Repo
+*
+!.gitignore
+!index.html
+!README.md
+!CNAME
