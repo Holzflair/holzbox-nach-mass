@@ -1,6 +1,8 @@
 # Holzbox nach Maß – Konfigurator
 
-Interaktiver Online-Konfigurator für maßgefertigte Präsentationsboxen aus Holz mit Live-3D-Vorschau und 2D-Maßskizze.
+**Live-Seite:** https://holzbox.holzflair-ortenau.de/
 
-- **Live:** https://holzbox.holzflair-ortenau.de/
-- Produktmaße frei eingeben, Bauform, Holzart, Stärke, Ausstattung, Logo & Produktfotos konfigurieren und direkt unverbindlich eine Musterbox oder Serie anfragen.
+Interaktiver Online-Konfigurator für maßgefertigte Präsentationsboxen aus Holz mit Live-3D-Vorschau, 2D-Maßskizze, Logo- & Produktfoto-Upload sowie direkter Anfrage-Funktion.
+
+- **Single-Page-HTML**, alles in einer Datei (funktioniert auch offline und auf dem iPhone).
+- **Stand:** 12.12.2026
